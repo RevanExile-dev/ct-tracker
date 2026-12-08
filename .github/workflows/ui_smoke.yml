@@ -12,7 +12,9 @@ permissions:
 
 jobs:
   responsive-toolbar:
-    runs-on: ubuntu-latest
+    # ubuntu-24.04 fisso (non "latest"): ubuntu-latest e' passato a 26.04, che
+    # Playwright non supporta; senza questo ogni PR su web/** fallirebbe qui.
+    runs-on: ubuntu-24.04
     defaults:
       run:
         working-directory: web

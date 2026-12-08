@@ -37,7 +37,10 @@ jobs:
       github.event_name != 'deployment_status' ||
       (github.event.deployment_status.state == 'success' &&
        github.event.deployment.environment == 'Production')
-    runs-on: ubuntu-latest
+    # ubuntu-24.04 fisso (non "latest"): ubuntu-latest e' passato a 26.04, che
+    # Playwright 1.56 non supporta ("Cannot install dependencies"): il controllo
+    # falliva ogni giorno prima ancora di aprire il sito.
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
