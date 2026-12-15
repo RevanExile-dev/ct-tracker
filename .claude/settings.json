@@ -6,7 +6,8 @@
       "mcp__github__actions_get",
       "mcp__github__get_job_logs",
       "mcp__github__list_pull_requests",
-      "mcp__github__issue_read"
+      "mcp__github__issue_read",
+      "mcp__Remote_Desktop_Commander"
     ]
   },
   "hooks": {
